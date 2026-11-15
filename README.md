@@ -21,6 +21,5 @@
 
 [Notebook Visualisasi Transaksi](notebooks/visualisasi_transaksi_pos.ipynb)
 
-Empat visualisasi transaksi tahun 2025 digabung menjadi satu gambar rasio 1:1. Grafik tidak dipotong dan dipisahkan dengan jarak antarpanel.
-
+Empat visualisasi transaksi tahun 2025.
 ![Visualisasi gabungan transaksi POS tahun 2025](outputs/visualisasi/visualisasi_gabungan_2025.svg)
