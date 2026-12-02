@@ -23,3 +23,12 @@
 
 Empat visualisasi transaksi tahun 2025.
 ![Visualisasi gabungan transaksi POS tahun 2025](outputs/visualisasi/visualisasi_gabungan_2025.png)
+
+## Tugas 4 — Preprocessing Data
+
+[Notebook Preprocessing Data](notebooks/tugas_preprocessing_data.ipynb)
+
+- Penanganan missing value dengan kategori `K_UNKNOWN` dan median.
+- One-hot encoding untuk kolom kategorikal.
+- Scaling kolom numerik menggunakan `RobustScaler`.
+- Hasil preprocessing disimpan ke `outputs/preprocessing/transaksi_pos_preprocessed.csv`.
